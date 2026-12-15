@@ -24,7 +24,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
 body {
   font-family: var(--sans);
   color: var(--ink);
@@ -610,7 +610,5 @@ img.pos-80 { object-position: center 80% !important; }
 .gallery--4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 1080px) { .gallery--4 { grid-template-columns: repeat(2, 1fr); } }
 
-/* Barra do topo sempre fixa (não rola com a página) */
-.header { position: fixed; top: 0; left: 0; right: 0; }
-body { padding-top: 78px; }
-@media (max-width: 720px) { body { padding-top: 64px; } }
+/* Barra do topo só no topo da página: rola junto e não acompanha a tela */
+.header { position: relative; }
