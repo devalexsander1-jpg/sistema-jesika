@@ -45,7 +45,7 @@ const CONFIG = {
     "Harmonização": "img/harmonizacao-antes-depois.jpg",
     "Lábios": "img/labial-resultado.jpg",
     "Toxina botulínica": "img/botox-antes-depois.jpg",
-    "Bioestimulador": "img/bioestimulador-voucher.jpg",
+    "Bioestimulador": "img/jessika-atendimento.jpg",
     "Pele": "img/perfil-depois.jpg",
     "Corporal": "img/gluteo-depois.jpg",
   },
@@ -53,7 +53,7 @@ const CONFIG = {
   servicos: [
     // ---------- Harmonização ----------
     { id: "avaliacao", nome: "Avaliação facial e corporal", categoria: "Harmonização", preco: null, duracao: 30, popular: true,
-      foto: "img/jessika-atendimento.jpg",
+      foto: "img/jessika-retrato.jpg",
       descricao: "O primeiro passo: uma conversa para entender o que te incomoda e montar um planejamento exclusivo, sem promessas vazias nem tratamentos genéricos." },
     { id: "harmonizacao", nome: "Harmonização facial", categoria: "Harmonização", preco: null, duracao: 90, popular: true,
       descricao: "Planejamento exclusivo, técnica avançada e olhar clínico refinado. Um rosto bem tratado, sem excessos e sem perder a sua identidade." },
