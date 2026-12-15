@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dra. Jessika Sales — Estética Facial & Corporal</title>
+  <meta name="description" content="Dra. Jessika Sales, biomédica esteta no Centro de Uberlândia: harmonização facial, preenchimento labial, rinomodelação, botox, bioestimulador de colágeno e preenchimento glúteo. Agende sua avaliação." />
+  <meta name="theme-color" content="#F6F1EC" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=2" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="logo" aria-label="Início">
+        <span class="logo__name">Jessika Sales</span>
+        <span class="logo__sub">Estética Facial &amp; Corporal</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#procedimentos">Procedimentos</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#como-funciona">Como agendar</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header__cta">
+        <div class="header__phone">
+          <strong data-cfg="telefone"></strong>
+          <small data-cfg="horarioTexto"></small>
+        </div>
+        <button class="btn btn--gold" data-open="servicos">Agendar</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__kicker">Biomédica esteta · Uberlândia</p>
+          <h1 class="hero__title">Beleza natural, <br />sem <br />exageros</h1>
+          <p class="hero__lead">Harmonização facial, preenchimento labial, botox e bioestimuladores com um planejamento exclusivo para o seu rosto, no Centro de Uberlândia.</p>
+          <div class="hero__actions">
+            <button class="btn btn--gold btn--lg" data-open="servicos">Agendar avaliação <i class="ico ico-arrow"></i></button>
+            <a class="btn-play" data-cfg-href="wa" target="_blank" rel="noopener">
+              <span class="btn-play__circle"><i class="ico ico-wa"></i></span> Falar no WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="hero__img">
+          <img src="img/jessika-hero.jpg" alt="Dra. Jessika Sales" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DIFERENCIAIS ================= -->
+    <section class="features container">
+      <div class="feature reveal">
+        <span class="feature__ico"><i class="ico ico-shield"></i></span>
+        <div><h3>Biomédica <br />certificada</h3><p>Certificada pela American Society of Anatomy (EUA)</p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__ico"><i class="ico ico-sparkle"></i></span>
+        <div><h3>MBA em <br />Harvard</h3><p>Business &amp; Aesthetic Health</p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__ico"><i class="ico ico-leaf"></i></span>
+        <div><h3>Protocolos <br />individuais</h3><p>Sem promessas vazias nem tratamentos genéricos</p></div>
+      </div>
+      <div class="feature reveal">
+        <span class="feature__ico"><i class="ico ico-calendar"></i></span>
+        <div><h3>Agende <br />em minutos</h3><p>Escolha o procedimento e o horário pelo site</p></div>
+      </div>
+    </section>
+
+    <!-- ================= PROCEDIMENTOS ================= -->
+    <section class="section container" id="procedimentos">
+      <div class="section__head">
+        <h2 class="h2">Procedimentos mais procurados</h2>
+        <button class="link-arrow" data-open="servicos">Todos os procedimentos <i class="ico ico-arrow"></i></button>
+      </div>
+      <div class="chips chips--center" id="homeChips"></div>
+      <div class="cards" id="homeCards"></div>
+    </section>
+
+    <!-- ================= ESPECIALIDADES ================= -->
+    <section class="section container" id="especialidades">
+      <div class="section__head">
+        <h2 class="h2">Áreas de atuação</h2>
+        <span class="section__note">Do rosto ao corpo</span>
+      </div>
+      <div class="cats" id="homeCats"></div>
+    </section>
+
+    <!-- ================= RESULTADOS ================= -->
+    <section class="section container" id="resultados">
+      <div class="section__head">
+        <h2 class="h2">Resultados reais</h2>
+        <a class="link-arrow" data-cfg-href="insta" target="_blank" rel="noopener">Ver mais no Instagram <i class="ico ico-arrow"></i></a>
+      </div>
+      <div class="results">
+        <figure class="reveal"><img src="img/harmonizacao-antes-depois.jpg" alt="Antes e depois de harmonização facial" loading="lazy" /><figcaption>Harmonização facial</figcaption></figure>
+        <figure class="reveal"><img src="img/rino-antes-depois.jpg" alt="Antes e depois de rinomodelação" loading="lazy" class="pos-60" /><figcaption>Rinomodelação</figcaption></figure>
+        <figure class="reveal"><img src="img/botox-antes-depois.jpg" alt="Antes e depois de toxina botulínica" loading="lazy" /><figcaption>Toxina botulínica</figcaption></figure>
+        <figure class="reveal"><img src="img/mento-antes-depois.jpg" alt="Antes e depois de preenchimento de mento" loading="lazy" /><figcaption>Preenchimento de mento</figcaption></figure>
+        <figure class="reveal results__pair"><div><img src="img/labial-madura-antes.jpg" alt="Lábios antes do preenchimento" loading="lazy" /><span>Antes</span></div><div><img src="img/labial-madura-depois.jpg" alt="Lábios depois do preenchimento" loading="lazy" /><span>Depois</span></div><figcaption>Rejuvenescimento labial</figcaption></figure>
+        <figure class="reveal results__pair"><div><img src="img/gluteo-antes.jpg" alt="Glúteo antes do preenchimento" loading="lazy" /><span>Antes</span></div><div><img src="img/gluteo-depois.jpg" alt="Glúteo depois do preenchimento" loading="lazy" /><span>Depois</span></div><figcaption>Preenchimento glúteo</figcaption></figure>
+      </div>
+      <p class="results__note">Fotos de pacientes da Dra. Jessika, publicadas no Instagram dela. Os resultados variam de pessoa para pessoa.</p>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="section container" id="sobre">
+      <div class="about reveal">
+        <div class="about__img">
+          <img src="img/jessika-retrato.jpg" alt="Dra. Jessika Sales" class="pos-20" />
+        </div>
+        <div class="about__text">
+          <h2 class="h2 h2--caps">Dra. Jessika Sales</h2>
+          <p>Biomédica esteta, certificada pela <b>American Society of Anatomy</b> e com MBA em Business &amp; Aesthetic Health por <b>Harvard</b>. Para ela, harmonização não é mudar quem você é: é valorizar seus traços com técnica, planejamento e olhar clínico.</p>
+          <ul class="checks">
+            <li>Planejamento exclusivo para cada paciente</li>
+            <li>Equilíbrio entre técnica e o que você deseja</li>
+            <li>Resultados naturais, sem exageros</li>
+          </ul>
+        </div>
+        <div class="about__stats">
+          <div><strong id="statSvc">10+</strong><span>procedimentos<br />faciais e corporais</span></div>
+          <div><strong>4.400+</strong><span>seguidores no<br />Instagram</span></div>
+          <div><strong>100%</strong><span>protocolos<br />individuais</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMO AGENDAR ================= -->
+    <section class="section container" id="como-funciona">
+      <h2 class="h2 center">Como agendar</h2>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__ico"><i class="ico ico-list"></i></span><h3>Escolha o procedimento</h3><p>Na dúvida, comece pela avaliação</p></li>
+        <li class="reveal"><span class="steps__ico"><i class="ico ico-calendar"></i></span><h3>Dia e horário</h3><p>Veja os horários disponíveis</p></li>
+        <li class="reveal"><span class="steps__ico"><i class="ico ico-wa"></i></span><h3>Seu WhatsApp</h3><p>Identificação rápida, sem cadastro</p></li>
+        <li class="reveal"><span class="steps__ico"><i class="ico ico-check"></i></span><h3>Confirmação</h3><p>A Dra. Jessika confirma pelo WhatsApp</p></li>
+      </ol>
+    </section>
+
+    <!-- ================= INSTAGRAM ================= -->
+    <section class="section container" id="instagram">
+      <div class="section__head">
+        <h2 class="h2">Direto do Instagram</h2>
+        <a class="link-arrow" data-cfg-href="insta" target="_blank" rel="noopener"><span data-cfg="instagramUser"></span> <i class="ico ico-arrow"></i></a>
+      </div>
+      <div class="gallery">
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/labial-close.jpg" alt="Preenchimento labial" loading="lazy" /></a>
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/jessika-atendimento.jpg" alt="Dra. Jessika em atendimento" loading="lazy" /></a>
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/marca-caixa.jpg" alt="Kit com a marca Dra. Jessika Sales" loading="lazy" /></a>
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/jessika-praia.jpg" alt="Dra. Jessika Sales" loading="lazy" class="pos-20" /></a>
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/labial-resultado.jpg" alt="Resultado de preenchimento labial" loading="lazy" /></a>
+        <a data-cfg-href="insta" target="_blank" rel="noopener"><img src="img/botox-antes-depois-2.jpg" alt="Antes e depois de botox" loading="lazy" /></a>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section class="section container" id="contato">
+      <div class="visit reveal">
+        <div class="visit__info">
+          <h2 class="h2">Onde atendo</h2>
+          <p class="visit__addr"><i class="ico ico-pin"></i><span data-cfg="endereco"></span></p>
+          <table class="hours">
+            <tr><td>Segunda a sexta</td><td>Com hora marcada</td></tr>
+            <tr><td>Sábado</td><td>Consultar disponibilidade</td></tr>
+            <tr class="is-off"><td>Domingo</td><td>Fechado</td></tr>
+          </table>
+          <p class="section__note" style="margin-top:14px">O endereço completo é enviado na confirmação do agendamento.</p>
+          <div class="visit__btns">
+            <a class="btn btn--dark" data-cfg-href="wa" target="_blank" rel="noopener"><i class="ico ico-wa"></i>Chamar no WhatsApp</a>
+            <a class="btn btn--ghost" data-cfg-href="insta" target="_blank" rel="noopener"><i class="ico ico-insta"></i>Instagram</a>
+          </div>
+        </div>
+        <div class="visit__map">
+          <iframe title="Mapa — Centro de Uberlândia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Centro%2C%20Uberl%C3%A2ndia%20-%20MG&z=15&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section container">
+      <div class="promo reveal">
+        <div class="promo__text">
+          <h2 class="h2">Se olhar no espelho <br />e se reconhecer</h2>
+          <p>Agende sua avaliação e receba um planejamento feito só para você.</p>
+          <button class="btn btn--light" data-open="servicos">Agendar avaliação <i class="ico ico-arrow"></i></button>
+        </div>
+        <div class="promo__img">
+          <img src="img/jessika-praia.jpg" alt="Dra. Jessika Sales" class="pos-20" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo__name">Jessika Sales</span>
+        <span class="logo__sub">Estética Facial &amp; Corporal</span>
+        <p class="footer__copy">© <span id="ano"></span> Dra. Jessika Sales. Todos os direitos reservados.</p>
+      </div>
+      <div>
+        <h4>Procedimentos</h4>
+        <ul id="footerServices"></ul>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#sobre">Sobre a Dra. Jessika</a></li>
+          <li><a href="#como-funciona">Como agendar</a></li>
+          <li><a href="#" data-open="agendamentos">Meus agendamentos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li data-cfg="endereco"></li>
+          <li><a data-cfg-href="wa" target="_blank" rel="noopener" data-cfg="telefone"></a></li>
+          <li data-cfg="horarioTexto"></li>
+          <li class="socials">
+            <a data-cfg-href="insta" target="_blank" rel="noopener" aria-label="Instagram"><i class="ico ico-insta"></i></a>
+            <a data-cfg-href="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ico ico-wa"></i></a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer__card">
+        <h4>Agende sua avaliação</h4>
+        <p>Escolha o procedimento e o melhor horário direto pelo site.</p>
+        <button class="btn btn--gold btn--block" data-open="servicos">Agendar agora</button>
+        <button class="btn btn--ghost btn--block" data-open="agendamentos">Meus agendamentos</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TAB BAR (celular) ================= -->
+  <nav class="tabbar" aria-label="Navegação rápida">
+    <a href="#topo" class="tabbar__item is-active"><i class="ico ico-home"></i><span>Início</span></a>
+    <button class="tabbar__item" data-open="servicos"><i class="ico ico-list"></i><span>Procedimentos</span></button>
+    <button class="tabbar__item tabbar__item--main" data-open="agendar"><i class="ico ico-calendar"></i><span>Agendar <b class="cart-count" hidden>0</b></span></button>
+    <button class="tabbar__item" data-open="agendamentos"><i class="ico ico-check"></i><span>Agendamentos</span></button>
+  </nav>
+
+  <!-- ================= APP DE AGENDAMENTO ================= -->
+  <div class="booking" id="booking" aria-hidden="true">
+    <div class="booking__backdrop" data-close></div>
+    <div class="booking__panel" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+      <header class="bk-head">
+        <button class="icon-btn" id="bkBack" aria-label="Voltar"><i class="ico ico-back"></i></button>
+        <h2 id="bkTitle">Procedimentos</h2>
+        <button class="icon-btn" data-close aria-label="Fechar"><i class="ico ico-close"></i></button>
+      </header>
+      <div class="bk-progress" id="bkProgress">
+        <span data-step="1">Procedimentos</span><span data-step="2">Data e horário</span><span data-step="3">Identificação</span><span data-step="4">Confirmação</span>
+      </div>
+      <div class="bk-body" id="bkBody"></div>
+      <footer class="bk-foot" id="bkFoot"></footer>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
