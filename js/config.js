@@ -4,6 +4,8 @@
    Ela agenda pelo WhatsApp: não tem sistema de agenda externo.
    Valores não são divulgados → todos "Sob avaliação".
    ========================================================= */
+const U = (id, w = 900) => `https://images.unsplash.com/photo-${id}?w=${w}&q=80`;
+
 const CONFIG = {
   nome: "Dra. Jessika Sales",
   subtitulo: "Estética Facial & Corporal",
@@ -41,13 +43,14 @@ const CONFIG = {
   antecedenciaMin: 120,
 
   categorias: ["Harmonização", "Lábios", "Toxina botulínica", "Bioestimulador", "Pele", "Corporal"],
+  // fotos de banco (Unsplash): sem fotos de pacientes no site
   fotosCategoria: {
-    "Harmonização": "img/harmonizacao-antes-depois.jpg",
-    "Lábios": "img/labial-resultado.jpg",
-    "Toxina botulínica": "img/botox-antes-depois.jpg",
+    "Harmonização": U("1531746020798-e6953c6e8e04"),
+    "Lábios": U("1487412947147-5cebf100ffc2"),
+    "Toxina botulínica": U("1508214751196-bcfd4ca60f91"),
     "Bioestimulador": "img/jessika-atendimento.jpg",
-    "Pele": "img/perfil-depois.jpg",
-    "Corporal": "img/gluteo-depois.jpg",
+    "Pele": U("1570172619644-dfd03ed5d881"),
+    "Corporal": U("1519824145371-296894a0daa9"),
   },
 
   servicos: [
@@ -57,23 +60,23 @@ const CONFIG = {
       descricao: "O primeiro passo: uma conversa para entender o que te incomoda e montar um planejamento exclusivo, sem promessas vazias nem tratamentos genéricos." },
     { id: "harmonizacao", nome: "Harmonização facial", categoria: "Harmonização", preco: null, duracao: 90, popular: true,
       descricao: "Planejamento exclusivo, técnica avançada e olhar clínico refinado. Um rosto bem tratado, sem excessos e sem perder a sua identidade." },
-    { id: "fullface", nome: "Full face com ácido hialurônico", categoria: "Harmonização", preco: null, duracao: 90, foto: "img/perfil-depois.jpg",
+    { id: "fullface", nome: "Full face com ácido hialurônico", categoria: "Harmonização", preco: null, duracao: 90, foto: U("1616394584738-fc6e612e71b9"),
       descricao: "Reposição de volume e sustentação em vários pontos do rosto, para devolver contorno e firmeza de forma natural." },
-    { id: "rino", nome: "Rinomodelação", categoria: "Harmonização", preco: null, duracao: 45, popular: true, foto: "img/rino-antes-depois.jpg",
+    { id: "rino", nome: "Rinomodelação", categoria: "Harmonização", preco: null, duracao: 45, popular: true, foto: U("1552693673-1bf958298935"),
       descricao: "Ácido hialurônico para alinhar o perfil, suavizar ondulações e levantar a ponta do nariz, sem cirurgia." },
-    { id: "mento", nome: "Preenchimento de mento (queixo)", categoria: "Harmonização", preco: null, duracao: 45, foto: "img/mento-antes-depois.jpg",
+    { id: "mento", nome: "Preenchimento de mento (queixo)", categoria: "Harmonização", preco: null, duracao: 45, foto: U("1512290923902-8a9f81dc236c"),
       descricao: "Devolve estrutura ao queixo e equilibra o perfil, com leveza e respeitando o desejo da paciente." },
 
     // ---------- Lábios ----------
     { id: "labial", nome: "Preenchimento labial", categoria: "Lábios", preco: null, duracao: 60, popular: true,
       descricao: "Presença, hidratação e contorno. Lábios bem desenhados, do jeitinho que você espera, com naturalidade nos detalhes." },
-    { id: "labial-madura", nome: "Rejuvenescimento labial", categoria: "Lábios", preco: null, duracao: 60, foto: "img/labial-madura-depois.jpg",
+    { id: "labial-madura", nome: "Rejuvenescimento labial", categoria: "Lábios", preco: null, duracao: 60, foto: U("1576426863848-c21f53c60b19"),
       descricao: "A jovialidade que 1 ml traz para o lábio: devolve volume e contorno perdidos com o tempo. Retoque após 30 dias." },
 
     // ---------- Toxina botulínica ----------
     { id: "botox", nome: "Toxina botulínica (Botox)", categoria: "Toxina botulínica", preco: null, duracao: 45, popular: true,
       descricao: "Suaviza as marcas de expressão e deixa o rosto mais descansado, mantendo a sua naturalidade." },
-    { id: "botox-avancado", nome: "Botox em pontos avançados", categoria: "Toxina botulínica", preco: null, duracao: 45, foto: "img/botox-antes-depois-2.jpg",
+    { id: "botox-avancado", nome: "Botox em pontos avançados", categoria: "Toxina botulínica", preco: null, duracao: 45, foto: U("1590439471364-192aa70c0b53"),
       descricao: "Além dos pontos tradicionais de testa e olhos, outros pontos indicados conforme a sua avaliação." },
 
     // ---------- Bioestimulador ----------
@@ -87,7 +90,7 @@ const CONFIG = {
     // ---------- Corporal ----------
     { id: "gluteo", nome: "Preenchimento glúteo", categoria: "Corporal", preco: null, duracao: 90, popular: true,
       descricao: "Menos irregularidade, mais firmeza, contorno mais uniforme e uma pele visivelmente mais lisa." },
-    { id: "corporal", nome: "Protocolo corporal personalizado", categoria: "Corporal", preco: null, duracao: 60, foto: "img/gluteo-antes.jpg",
+    { id: "corporal", nome: "Protocolo corporal personalizado", categoria: "Corporal", preco: null, duracao: 60, foto: U("1544161515-4ab6ce6db874"),
       descricao: "Cada corpo tem um ritmo. Um plano feito com constância e cuidado para um resultado natural e duradouro." },
   ],
 
